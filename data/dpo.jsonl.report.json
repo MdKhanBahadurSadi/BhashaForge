@@ -1,0 +1,11 @@
+{
+  "label": "SEED — not a full preference dataset",
+  "counts_by_source": {
+    "shakkho_sample_verdict_seed": 4,
+    "seed_handwritten": 40
+  },
+  "duplicates_removed": 0,
+  "rows_written": 44,
+  "bytes_written": 44784,
+  "output": "/home/hatch/workspace/bhashaforge/data/dpo.jsonl"
+}

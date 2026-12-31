@@ -1,0 +1,9 @@
+{
+  "source": "data/sft_max.jsonl (Bangla-Instruct MIT subset, see sft_max report)",
+  "method": "seeded shuffle seed=42 of 24000 rows, first 16000",
+  "rows_written": 16000,
+  "bytes_written": 46860654,
+  "gz_bytes": 8748801,
+  "avg_chars_per_row": 1184,
+  "output": "data/sft_strong.jsonl"
+}

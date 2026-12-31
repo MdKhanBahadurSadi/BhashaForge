@@ -1,0 +1,15 @@
+{
+  "source": "Hugging Face md-nishat-008/Bangla-Instruct (TigerLLM Bangla-Instruct)",
+  "source_license": "MIT (dataset card, verified 2026-12-30)",
+  "source_total_rows": 342391,
+  "sampling": "strided blocks of 100 via datasets-server rows API",
+  "fetched": 10000,
+  "empty_or_short": 6,
+  "too_long": 0,
+  "low_bengali_ratio": 1176,
+  "exact_duplicates": 22,
+  "contamination_flagged_dropped": 11,
+  "rows_written": 8000,
+  "bytes_written": 23656398,
+  "output": "/home/hatch/workspace/bhashaforge/data/sft.jsonl"
+}

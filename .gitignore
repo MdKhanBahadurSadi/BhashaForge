@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Model artifacts (বড় ফাইল repo-তে নয়)
+checkpoints/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+outputs/
+runs/
+wandb/
+
+# Data (আসল corpus আলাদা জায়গায়, ledger repo-তে)
+data/raw/
+data/processed/
+*.parquet
+
+# Env / secrets
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+# BhashaForge core/demo dependencies only.
+# Training dependencies (torch, transformers, trl, peft, bitsandbytes, ...)
+# live in a separate requirements file maintained with the training code.
+fastapi
+uvicorn
+pyyaml
+matplotlib
+pytest
+httpx

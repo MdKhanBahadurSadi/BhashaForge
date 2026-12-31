@@ -1,0 +1,86 @@
+# BhashaForge — default configuration (Project 12/12, Bengali LLM alignment capstone)
+# NOTE: Values here are planned hyperparameters / paths, not measured results.
+# Anything produced in demo/sample mode is labelled "sample" in its output.
+
+project:
+  name: BhashaForge
+  seed: 42
+
+# Base model: Qwen/Qwen2.5-1.5B-Instruct is Apache-2.0.
+# WARNING: Qwen2.5-3B-Instruct is NOT Apache-2.0 (Qwen Research licence,
+# non-commercial), so the 3B size was deliberately not chosen.
+# If a bigger GPU is available, Qwen/Qwen2.5-7B-Instruct (Apache-2.0)
+# is the larger alternative.
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+base_model_alternative: Qwen/Qwen2.5-7B-Instruct
+license: Apache-2.0
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+qlora:
+  load_in_4bit: true
+  quant_type: nf4
+  double_quant: true
+  compute_dtype: bfloat16
+
+training:
+  cpt:            # continued pretraining on Bangla corpus
+    learning_rate: 0.0001
+    epochs: 1
+    per_device_batch_size: 4
+    grad_accum: 8
+    max_length: 1024
+  sft:            # Bengali instruction tuning
+    learning_rate: 0.0002
+    epochs: 3
+    per_device_batch_size: 4
+    grad_accum: 8
+    max_length: 1024
+  dpo:            # preference optimisation (pairs from Shakkho verdicts)
+    learning_rate: 0.000005
+    epochs: 1
+    per_device_batch_size: 2
+    grad_accum: 16
+    max_length: 1024
+    beta: 0.1
+
+data:
+  # BornoBoonon processed corpus on Sadi's PC (180 MB Bangla Wikipedia,
+  # train/val/test splits). PC path kept as a plain string option; it only
+  # exists on that machine, so demo/sample mode never depends on it.
+  bornoboonon_processed_path: "C:\\BornoBoonon\\data\\processed"
+  sample_corpus_path: data/sample/sample_corpus.jsonl
+  mix:
+    cpt: [bornoboonon_wikipedia]
+    sft: [bengali_instructions]
+    dpo: [shakkho_preference_pairs]
+  license_ledger_path: data/license_ledger.json
+  dedup_near_threshold: 0.85
+  quality:
+    min_chars: 40
+    max_repetition_ratio: 0.6
+  contamination_ngram: 8
+
+eval:
+  bhashabench_path: data/bhashabench/bhashabench.jsonl
+  # lm-evaluation-harness task names, spelling exactly as in the lm-eval
+  # repo (including "bangla_poenbookQA" — that is how the repo spells it).
+  lm_eval_tasks: [bangla_mmlu, bangla_commonsenseQA, bangla_boolQA, bangla_piQA, bangla_poenbookQA]
+
+serving:
+  quant_formats: [gguf_q4_k_m, gguf_q8_0, awq]
+  gguf:
+    formats: [q4_k_m, q8_0]
+  awq:
+    bits: 4
+    group_size: 128
+  vllm:
+    dtype: bfloat16
+    max_model_len: 4096
+    gpu_memory_utilization: 0.9
+
+seed: 42

@@ -1,0 +1,119 @@
+{
+  "_sample": true,
+  "claims": [
+    {
+      "against_evidence": [],
+      "confidence": 82,
+      "contradiction_note": "",
+      "for_evidence": [
+        {
+          "quote": "নমুনা quote: শীত মৌসুমে দূষণের মাত্রা বর্ষার তুলনায় বেশি রেকর্ড হয়েছে। (sample)",
+          "source_id": "sample-src-1",
+          "strength": 0.8
+        }
+      ],
+      "freshness_warning": "নমুনা ডেটা — আসল সিদ্ধান্তের আগে হালনাগাদ পরিমাপ দরকার। (sample)",
+      "id": "sample-claim-1",
+      "text": "শীতকালে ঢাকার বায়ুদূষণ বর্ষার তুলনায় বেশি থাকে। (sample claim)",
+      "verdict": "supported",
+      "verdict_bn": "সমর্থিত"
+    },
+    {
+      "against_evidence": [
+        {
+          "quote": "নমুনা quote: নির্গমনের উৎস বন্ধ না করলে শুধু সবুজায়নে শহরব্যাপী দূষণ বড় মাত্রায় কমে না। (sample)",
+          "source_id": "sample-src-2",
+          "strength": 0.75
+        }
+      ],
+      "confidence": 78,
+      "contradiction_note": "নমুনা নোট: একক উপায়ে পুরোপুরি সমাধানের দাবি প্রমাণে টেকে না। (sample)",
+      "for_evidence": [],
+      "freshness_warning": "",
+      "id": "sample-claim-2",
+      "text": "শুধু গাছ লাগালেই ঢাকার বায়ুদূষণ পুরোপুরি দূর হয়ে যাবে। (sample claim)",
+      "verdict": "contradicted",
+      "verdict_bn": "খণ্ডিত"
+    },
+    {
+      "against_evidence": [
+        {
+          "quote": "নমুনা quote: যানবাহনকেই বড় উৎস বলা হয়েছে, খাতভিত্তিক হিসাব অস্পষ্ট। (sample)",
+          "source_id": "sample-src-4",
+          "strength": 0.65
+        }
+      ],
+      "confidence": 55,
+      "contradiction_note": "নমুনা নোট: সূত্রগুলো প্রধান উৎস নিয়ে একমত নয়। (sample)",
+      "for_evidence": [
+        {
+          "quote": "নমুনা quote: আধুনিক ভাটায় রূপান্তরে নির্গমন কমে। (sample)",
+          "source_id": "sample-src-3",
+          "strength": 0.7
+        }
+      ],
+      "freshness_warning": "",
+      "id": "sample-claim-3",
+      "text": "ইটভাটা আধুনিকায়ন বায়ুদূষণ কমাতে সবচেয়ে বড় ভূমিকা রাখবে। (sample claim)",
+      "verdict": "mixed",
+      "verdict_bn": "মিশ্র প্রমাণ"
+    },
+    {
+      "against_evidence": [],
+      "confidence": 35,
+      "contradiction_note": "",
+      "for_evidence": [],
+      "freshness_warning": "",
+      "id": "sample-claim-4",
+      "text": "আগামী বছর ঢাকার বায়ুদূষণ ঠিক অর্ধেকে নেমে আসবে। (sample claim)",
+      "verdict": "insufficient",
+      "verdict_bn": "প্রমাণ অপর্যাপ্ত"
+    }
+  ],
+  "question": "নমুনা প্রশ্ন: ঢাকার বায়ুদূষণ নিয়ে কোন দাবিগুলো প্রমাণ দ্বারা সমর্থিত? (sample)",
+  "sample_notice": "SAMPLE DATA — এটি শুধু converter পরীক্ষার জন্য বানানো নমুনা। এখানকার দাবি, quote ও সংখ্যা কোনোটাই আসল পরিমাপ বা আসল সাক্ষ্য (Shakkho) রান-এর output নয়। আসল DPO ডেটার জন্য সাক্ষ্য-র প্রকৃত report JSON ব্যবহার করো।",
+  "sources": [
+    {
+      "credibility": 0.0,
+      "date": "",
+      "excerpt": "sample",
+      "id": "sample-src-1",
+      "kind": "report",
+      "title": "নমুনা সূত্র ১ (sample)",
+      "url": ""
+    },
+    {
+      "credibility": 0.0,
+      "date": "",
+      "excerpt": "sample",
+      "id": "sample-src-2",
+      "kind": "review",
+      "title": "নমুনা সূত্র ২ (sample)",
+      "url": ""
+    },
+    {
+      "credibility": 0.0,
+      "date": "",
+      "excerpt": "sample",
+      "id": "sample-src-3",
+      "kind": "report",
+      "title": "নমুনা সূত্র ৩ (sample)",
+      "url": ""
+    },
+    {
+      "credibility": 0.0,
+      "date": "",
+      "excerpt": "sample",
+      "id": "sample-src-4",
+      "kind": "report",
+      "title": "নমুনা সূত্র ৪ (sample)",
+      "url": ""
+    }
+  ],
+  "verdict_summary": {
+    "contradicted": 1,
+    "insufficient": 1,
+    "mixed": 1,
+    "supported": 1
+  }
+}

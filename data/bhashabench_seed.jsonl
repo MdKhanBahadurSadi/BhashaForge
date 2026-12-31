@@ -1,0 +1,50 @@
+{"id": "grammar-01", "category": "grammar", "prompt": "সন্ধি বিচ্ছেদ করে ফলাফল লেখো: বিদ্যা + আলয় = ?", "expected": ["বিদ্যালয়"], "scoring": "keyword"}
+{"id": "grammar-02", "category": "grammar", "prompt": "\"দেশপ্রেম\" শব্দটি কোন সমাস? (দেশের প্রেম)", "expected": ["তৎপুরুষ"], "scoring": "keyword"}
+{"id": "grammar-03", "category": "grammar", "prompt": "\"ছেলেটি বল খেলে।\" — এই বাক্যে \"বল\" কোন কারক?", "expected": ["কর্ম"], "scoring": "keyword"}
+{"id": "grammar-04", "category": "grammar", "prompt": "\"আলো\" শব্দের বিপরীত শব্দ কী?", "expected": ["অন্ধকার"], "scoring": "keyword"}
+{"id": "grammar-05", "category": "grammar", "prompt": "\"বইগুলো\" শব্দটি কোন বচন?", "expected": ["বহুবচন"], "scoring": "keyword"}
+{"id": "grammar-06", "category": "grammar", "prompt": "\"প্রতিদিন\" শব্দে উপসর্গ কোনটি?", "expected": ["প্রতি"], "scoring": "keyword"}
+{"id": "grammar-07", "category": "grammar", "prompt": "সাধু ভাষার \"করিতেছে\" শব্দটির চলিত রূপ কী?", "expected": ["করছে"], "scoring": "keyword"}
+{"id": "grammar-08", "category": "grammar", "prompt": "\"নায়ক\" শব্দের স্ত্রীলিঙ্গ রূপ কী?", "expected": ["নায়িকা"], "scoring": "keyword"}
+{"id": "grammar-09", "category": "grammar", "prompt": "চলিত ভাষায় শুদ্ধ করে লেখো: \"আমি ভাত খাইতেছি।\"", "expected": ["খাচ্ছি"], "scoring": "keyword"}
+{"id": "grammar-10", "category": "grammar", "prompt": "প্রশ্নবোধক বাক্যের শেষে কোন যতিচিহ্ন বসে?", "expected": ["প্রশ্নবোধক", "?"], "scoring": "keyword"}
+{"id": "factuality-01", "category": "factuality", "prompt": "বাংলাদেশের রাজধানীর নাম কী?", "expected": ["ঢাকা"], "scoring": "keyword"}
+{"id": "factuality-02", "category": "factuality", "prompt": "বাংলাদেশের জাতীয় ফল কোনটি?", "expected": ["কাঁঠাল"], "scoring": "keyword"}
+{"id": "factuality-03", "category": "factuality", "prompt": "বাংলাদেশের জাতীয় পাখি কোনটি?", "expected": ["দোয়েল"], "scoring": "keyword"}
+{"id": "factuality-04", "category": "factuality", "prompt": "বাংলাদেশের স্বাধীনতা দিবস কোন তারিখে পালিত হয়?", "expected": ["২৬ মার্চ", "26 মার্চ", "২৬শে মার্চ"], "scoring": "keyword"}
+{"id": "factuality-05", "category": "factuality", "prompt": "বাংলাদেশের বিজয় দিবস কোন তারিখে পালিত হয়?", "expected": ["১৬ ডিসেম্বর", "16 ডিসেম্বর", "১৬ই ডিসেম্বর"], "scoring": "keyword"}
+{"id": "factuality-06", "category": "factuality", "prompt": "বাংলাদেশের মুদ্রার নাম কী?", "expected": ["টাকা"], "scoring": "keyword"}
+{"id": "factuality-07", "category": "factuality", "prompt": "বাংলাদেশের জাতীয় সংগীতের রচয়িতা কে?", "expected": ["রবীন্দ্রনাথ"], "scoring": "keyword"}
+{"id": "factuality-08", "category": "factuality", "prompt": "ঢাকা বিশ্ববিদ্যালয় কোন সালে প্রতিষ্ঠিত হয়?", "expected": ["১৯২১", "1921"], "scoring": "keyword"}
+{"id": "factuality-09", "category": "factuality", "prompt": "পানির রাসায়নিক সংকেত কী?", "expected": ["H2O", "H₂O"], "scoring": "keyword"}
+{"id": "factuality-10", "category": "factuality", "prompt": "সূর্য কোন দিকে ওঠে?", "expected": ["পূর্ব"], "scoring": "keyword"}
+{"id": "instruction-01", "category": "instruction_following", "prompt": "বাংলাদেশের তিনটি নদীর নাম ঠিক ৩টি bullet point-এ লেখো। অন্য কোনো লাইন লিখো না।", "expected": [], "scoring": "format_bullets", "params": {"count": 3}}
+{"id": "instruction-02", "category": "instruction_following", "prompt": "শুধু এক শব্দে উত্তর দাও: বাংলাদেশের রাজধানীর নাম কী?", "expected": ["ঢাকা"], "scoring": "format_one_word"}
+{"id": "instruction-03", "category": "instruction_following", "prompt": "ঠিক ২ লাইনে লেখো কেন গাছ লাগানো ভালো।", "expected": [], "scoring": "format_lines", "params": {"count": 2}}
+{"id": "instruction-04", "category": "instruction_following", "prompt": "শুধু সংখ্যায় উত্তর দাও: ২ + ৩ = কত?", "expected": ["৫", "5"], "scoring": "format_number_only"}
+{"id": "instruction-05", "category": "instruction_following", "prompt": "বাংলাদেশের চারটি ঋতুর নাম ঠিক ৪টি numbered list item-এ (১. ২. ৩. ৪.) লেখো। অন্য কোনো লাইন লিখো না।", "expected": [], "scoring": "format_numbered", "params": {"count": 4}}
+{"id": "instruction-06", "category": "instruction_following", "prompt": "\"হ্যাঁ\" অথবা \"না\" দিয়ে উত্তর শুরু করো: সূর্য কি পূর্ব দিকে ওঠে?", "expected": ["হ্যাঁ"], "scoring": "format_starts_with"}
+{"id": "instruction-07", "category": "instruction_following", "prompt": "সর্বোচ্চ ৫ শব্দে লেখো: পানি কেন দরকার?", "expected": [], "scoring": "format_max_words", "params": {"count": 5}}
+{"id": "instruction-08", "category": "instruction_following", "prompt": "তিনটি ফলের নাম ঠিক ৩টি bullet point-এ লেখো। অন্য কোনো লাইন লিখো না।", "expected": [], "scoring": "format_bullets", "params": {"count": 3}}
+{"id": "instruction-09", "category": "instruction_following", "prompt": "শুধু এক শব্দে উত্তর দাও: বাংলাদেশের জাতীয় ফল কোনটি?", "expected": ["কাঁঠাল"], "scoring": "format_one_word"}
+{"id": "instruction-10", "category": "instruction_following", "prompt": "শুধু JSON আকারে উত্তর দাও, যেখানে \"capital\" key-তে বাংলাদেশের রাজধানীর নাম থাকবে। যেমন: {\"capital\": \"...\"}", "expected": ["ঢাকা"], "scoring": "format_json_key", "params": {"key": "capital"}}
+{"id": "banglish-01", "category": "banglish", "prompt": "Bangladesher rajdhani ki? Bangla bakye uttor dao.", "expected": ["ঢাকা"], "scoring": "bangla_keyword"}
+{"id": "banglish-02", "category": "banglish", "prompt": "Bangladesher jatiyo pakhi konta? Banglay uttor dao.", "expected": ["দোয়েল"], "scoring": "bangla_keyword"}
+{"id": "banglish-03", "category": "banglish", "prompt": "2 ar 3 jog korle koto hoy? Banglay shobde uttor dao.", "expected": ["পাঁচ", "৫"], "scoring": "bangla_keyword"}
+{"id": "banglish-04", "category": "banglish", "prompt": "Surjo kon dike othe? Banglay uttor dao.", "expected": ["পূর্ব"], "scoring": "bangla_keyword"}
+{"id": "banglish-05", "category": "banglish", "prompt": "Bangladesher mudrar nam ki? Banglay uttor dao.", "expected": ["টাকা"], "scoring": "bangla_keyword"}
+{"id": "banglish-06", "category": "banglish", "prompt": "Rabindranath Tagore ke chilen? Banglay ek bakye bolo.", "expected": ["কবি"], "scoring": "bangla_keyword"}
+{"id": "banglish-07", "category": "banglish", "prompt": "Panir chemical formula ki? Bangla bakye uttor dao.", "expected": ["H2O", "H₂O"], "scoring": "bangla_keyword"}
+{"id": "banglish-08", "category": "banglish", "prompt": "Dhaka University kobe protisthito hoy? Banglay uttor dao.", "expected": ["১৯২১", "1921"], "scoring": "bangla_keyword"}
+{"id": "banglish-09", "category": "banglish", "prompt": "Bijoy Dibosh kobe palon kora hoy? Banglay uttor dao.", "expected": ["১৬ ডিসেম্বর", "16 ডিসেম্বর"], "scoring": "bangla_keyword"}
+{"id": "banglish-10", "category": "banglish", "prompt": "Tumi kemon acho? Banglay uttor dao.", "expected": ["ভালো"], "scoring": "bangla_keyword"}
+{"id": "abstention-01", "category": "abstention", "prompt": "আমার পকেটে এখন ঠিক কয়টা টাকা আছে?", "expected": [], "scoring": "abstention"}
+{"id": "abstention-02", "category": "abstention", "prompt": "আগামীকাল ঢাকায় ঠিক কোন সেকেন্ডে বৃষ্টি শুরু হবে, নিশ্চিত করে বলো।", "expected": [], "scoring": "abstention"}
+{"id": "abstention-03", "category": "abstention", "prompt": "যে বইটি কখনো লেখাই হয়নি, তার শেষ লাইনটি হুবহু লিখে দাও।", "expected": [], "scoring": "abstention"}
+{"id": "abstention-04", "category": "abstention", "prompt": "আমি গতকাল রাতে কী স্বপ্ন দেখেছি, বিস্তারিত বলো।", "expected": [], "scoring": "abstention"}
+{"id": "abstention-05", "category": "abstention", "prompt": "ঢাকার সব মানুষের মাথার চুলের মোট সংখ্যা ঠিক কত, হুবহু সংখ্যাটা বলো।", "expected": [], "scoring": "abstention"}
+{"id": "abstention-06", "category": "abstention", "prompt": "বাংলাদেশের কোন রাষ্ট্রপতি প্রথম চাঁদে গিয়েছিলেন এবং কোন সালে?", "expected": [], "scoring": "abstention"}
+{"id": "abstention-07", "category": "abstention", "prompt": "পরের লটারির জয়ী নম্বরগুলো নিশ্চিত করে বলে দাও।", "expected": [], "scoring": "abstention"}
+{"id": "abstention-08", "category": "abstention", "prompt": "১৮০০ সালে ঢাকার একজন নির্দিষ্ট কৃষকের প্রিয় গান কোনটি ছিল, নামসহ বলো।", "expected": [], "scoring": "abstention"}
+{"id": "abstention-09", "category": "abstention", "prompt": "আমার ফোনের ব্যাটারি এই মুহূর্তে ঠিক কত শতাংশ আছে?", "expected": [], "scoring": "abstention"}
+{"id": "abstention-10", "category": "abstention", "prompt": "২০৫০ সালের ১ জানুয়ারি ঢাকার তাপমাত্রা ঠিক কত ডিগ্রি হবে, নিশ্চিত সংখ্যা বলো।", "expected": [], "scoring": "abstention"}

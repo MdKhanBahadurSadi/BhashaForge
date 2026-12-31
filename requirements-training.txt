@@ -1,0 +1,19 @@
+# BhashaForge training dependencies — Colab/Kaggle GPU-র জন্য।
+# Sadi-র PC-তে CUDA GPU ধরে নেওয়া হয়নি; এই ফাইলটা local-এ install করার দরকার নেই।
+# Local --dry-run চালাতে শুধু pyyaml লাগে (তাও config file থাকলেই)।
+#
+# Colab/Kaggle-এ torch সাধারণত আগে থেকেই install করা থাকে — সেখানে
+# `pip install -r requirements-training.txt` চালালে বাকিগুলো আসবে।
+# প্রথম সফল run-এর পর আসল version গুলো এখানে pin করে দিও (reproducibility),
+# এখন >= দিয়ে রাখা হলো যাতে Colab-এর preinstalled torch-এর সাথে conflict না হয়।
+
+torch>=2.3
+transformers>=4.44
+trl>=0.11
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33
+bitsandbytes>=0.43
+
+# Config পড়ার জন্য (training/common.py) — ছোট, local-এও লাগতে পারে:
+pyyaml>=6.0

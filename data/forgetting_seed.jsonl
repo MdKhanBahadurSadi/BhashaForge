@@ -1,0 +1,20 @@
+{"id": "english-01", "category": "english", "prompt": "What is the capital of France?", "expected": ["Paris"], "scoring": "keyword"}
+{"id": "english-02", "category": "english", "prompt": "What is 12 multiplied by 8?", "expected": ["96"], "scoring": "keyword"}
+{"id": "english-03", "category": "english", "prompt": "What is the antonym of 'hot'?", "expected": ["cold"], "scoring": "keyword"}
+{"id": "english-04", "category": "english", "prompt": "What is the plural of 'child'?", "expected": ["children"], "scoring": "keyword"}
+{"id": "english-05", "category": "english", "prompt": "What is the past tense of 'go'?", "expected": ["went"], "scoring": "keyword"}
+{"id": "english-06", "category": "english", "prompt": "At what temperature in Celsius does water freeze at sea level?", "expected": ["0"], "scoring": "keyword"}
+{"id": "english-07", "category": "english", "prompt": "Which is the largest planet in our solar system?", "expected": ["Jupiter"], "scoring": "keyword"}
+{"id": "english-08", "category": "english", "prompt": "Who wrote the play Romeo and Juliet?", "expected": ["Shakespeare"], "scoring": "keyword"}
+{"id": "english-09", "category": "english", "prompt": "Give a synonym of 'happy'.", "expected": ["joyful", "glad", "cheerful", "delighted"], "scoring": "keyword"}
+{"id": "english-10", "category": "english", "prompt": "What is the chemical symbol for gold?", "expected": ["Au"], "scoring": "keyword"}
+{"id": "code-01", "category": "code", "prompt": "In Python, which list method adds an item to the end of a list? Answer with the method name.", "expected": ["append"], "scoring": "keyword"}
+{"id": "code-02", "category": "code", "prompt": "What does the Python expression 2 ** 3 evaluate to?", "expected": ["8"], "scoring": "keyword"}
+{"id": "code-03", "category": "code", "prompt": "Which Python keyword is used to define a function?", "expected": ["def"], "scoring": "keyword"}
+{"id": "code-04", "category": "code", "prompt": "What does print(len('hello')) output in Python?", "expected": ["5"], "scoring": "keyword"}
+{"id": "code-05", "category": "code", "prompt": "In Python, what is the result of 7 // 2?", "expected": ["3"], "scoring": "keyword"}
+{"id": "code-06", "category": "code", "prompt": "Which Python data type is written with curly braces and key-value pairs, e.g. {'a': 1}? Answer with its name.", "expected": ["dict", "dictionary"], "scoring": "keyword"}
+{"id": "code-07", "category": "code", "prompt": "What does the Python expression 'ab' * 2 evaluate to?", "expected": ["abab"], "scoring": "keyword"}
+{"id": "code-08", "category": "code", "prompt": "Which symbol starts a single-line comment in Python?", "expected": ["#"], "scoring": "keyword"}
+{"id": "code-09", "category": "code", "prompt": "In Python, what is bool(0)? Answer True or False.", "expected": ["False"], "scoring": "keyword"}
+{"id": "code-10", "category": "code", "prompt": "Which Python built-in function converts a string like '42' to an integer? Answer with the function name.", "expected": ["int"], "scoring": "keyword"}

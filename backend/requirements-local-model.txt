@@ -1,0 +1,10 @@
+# Local adapter (CPU inference) — ঐচ্ছিক।
+# torch CPU wheel আলাদা index থেকে নিতে হয়, নাহলে Windows-এ বিশাল CUDA build নামে:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch
+#   pip install -r backend/requirements-local-model.txt
+# start.py adapter folder থাকলে এটা নিজে বসানোর চেষ্টা করে; ব্যর্থ হলে
+# app demo/mock mode-এ চলবে, ভেঙে পড়বে না।
+transformers>=4.44
+peft>=0.12
+accelerate>=0.33
+safetensors>=0.4

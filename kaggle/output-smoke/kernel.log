@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":1.048133586,"data":"=== BhashaForge SFT smoke ===\n"}
+,{"stream_name":"stderr","time":34.360310162,"data":"WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/trl/\n"}
+,{"stream_name":"stderr","time":66.873193887,"data":"WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/trl/\n"}
+,{"stream_name":"stderr","time":99.885911188,"data":"WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/trl/\n"}
+,{"stream_name":"stderr","time":133.898911885,"data":"WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/trl/\n"}
+,{"stream_name":"stderr","time":169.909982472,"data":"WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/trl/\n"}
+,{"stream_name":"stderr","time":201.930845944,"data":"ERROR: Could not find a version that satisfies the requirement trl\u003e=0.11 (from versions: none)\n"}
+,{"stream_name":"stderr","time":201.93122793,"data":"ERROR: No matching distribution found for trl\u003e=0.11\n"}
+,{"stream_name":"stdout","time":202.035625234,"data":"pip install done 201 s\n"}
+,{"stream_name":"stdout","time":207.226000959,"data":"torch 2.11.0+cpu cuda False NO GPU\n"}
+,{"stream_name":"stderr","time":207.226427678,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":207.22686983,"data":"  File \"/kaggle/src/script.py\", line 24, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":207.226889016,"data":"    assert torch.cuda.is_available(), \"GPU পাওয়া যায়নি — accelerator চালু আছে কিনা দেখুন\"\n"}
+,{"stream_name":"stderr","time":207.226895881,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":207.226900554,"data":"AssertionError: GPU পাওয়া যায়নি — accelerator চালু আছে কিনা দেখুন\n"}
+,{"stream_name":"stderr","time":210.53635878,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":210.536398656,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":210.912630941,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":210.912664629,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":211.925109151,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":213.357771022,"data":"[NbConvertApp] Writing 296578 bytes to __results__.html\n"}
+]
